@@ -17,7 +17,7 @@ Cette programme requiert pour fonctionner :
 
 --
 
-This program, version 0.0.0 is a software giving you the possibility to see the requests coming in and out of your computer using Scapy.
+This program, version 0.3.2 is a software giving you the possibility to see the requests coming in and out of your computer using Scapy.
 
 There is no options at the moment !
 <3
